@@ -1,0 +1,80 @@
+/* Layout simple */
+body{
+  margin:0;
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  background:#f2f2f2;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.wrap{ width:min(1100px, 96vw); }
+
+.scene{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:14px;
+  overflow:hidden;
+  background:#fff;
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+/* Colores base */
+.sky{ fill:#cfefff; }
+.ground{ fill:#59c35a; }
+
+/* Montañas */
+.mountain-back{ fill:#9bb7c9; }
+.mountain-front{ fill:#6f93aa; }
+.snow{ fill:#ffffff; opacity:.95; }
+
+/* Camino */
+.path{
+  fill:none;
+  stroke:#d5b07a;
+  stroke-width:28;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  opacity:.95;
+}
+
+/* Sol */
+.sun-core{ fill:#f2c318; }
+.sun-rays line{
+  stroke:#f2c318;
+  stroke-width:10;
+  stroke-linecap:round;
+}
+
+/* Nubes */
+.cloud-puff{ fill:#ffffff; opacity:.95; }
+.cloud-base{ fill:#ffffff; opacity:.95; }
+
+/* Árbol */
+.trunk, .branch{
+  fill:none;
+  stroke:#7a4b2a;
+  stroke-width:18;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.branch{ stroke-width:14; }
+.leaf{ fill:#2fb24a; opacity:.95; }
+
+/* Flores */
+.stem{
+  stroke:#2a9a3d;
+  stroke-width:8;
+  stroke-linecap:round;
+}
+.petal{ fill:#ff4fb0; }
+.center{ fill:#ffd85a; }
+
+/* Pasto rayitas */
+.blade{
+  fill:none;
+  stroke:#1f8a33;
+  stroke-width:7;
+  stroke-linecap:round;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Paisaje</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <svg class="scene" viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg" aria-label="Paisaje">
+      <!-- Cielo -->
+      <rect class="sky" x="0" y="0" width="1000" height="600" />
+
+      <!-- Sol -->
+      <g class="sun">
+        <circle class="sun-core" cx="820" cy="120" r="60" />
+        <g class="sun-rays">
+          <line x1="820" y1="20"  x2="820" y2="-20" />
+          <line x1="820" y1="260" x2="820" y2="300" />
+          <line x1="720" y1="120" x2="680" y2="120" />
+          <line x1="920" y1="120" x2="960" y2="120" />
+          <line x1="750" y1="50"  x2="720" y2="20" />
+          <line x1="890" y1="50"  x2="920" y2="20" />
+          <line x1="750" y1="190" x2="720" y2="220" />
+          <line x1="890" y1="190" x2="920" y2="220" />
+        </g>
+      </g>
+
+      <!-- Nubes -->
+      <g class="cloud">
+        <circle class="cloud-puff" cx="190" cy="120" r="28"/>
+        <circle class="cloud-puff" cx="220" cy="110" r="35"/>
+        <circle class="cloud-puff" cx="260" cy="120" r="28"/>
+        <rect class="cloud-base" x="170" y="120" width="120" height="35" rx="18"/>
+      </g>
+
+      <g class="cloud">
+        <circle class="cloud-puff" cx="470" cy="85" r="22"/>
+        <circle class="cloud-puff" cx="495" cy="75" r="30"/>
+        <circle class="cloud-puff" cx="525" cy="85" r="22"/>
+        <rect class="cloud-base" x="450" y="85" width="105" height="30" rx="16"/>
+      </g>
+
+      <!-- Montañas -->
+      <path class="mountain-back" d="M 0 360 L 220 210 L 420 360 Z" />
+      <path class="mountain-back" d="M 260 360 L 520 190 L 760 360 Z" />
+      <path class="mountain-front" d="M 120 420 L 360 250 L 600 420 Z" />
+      <path class="mountain-front" d="M 520 420 L 730 270 L 1000 420 Z" />
+
+      <!-- Nieve -->
+      <path class="snow" d="M 210 240 L 220 210 L 240 238 L 260 220 L 280 245 L 260 270 L 240 255 L 220 270 Z" />
+      <path class="snow" d="M 500 225 L 520 190 L 545 220 L 570 205 L 595 235 L 575 265 L 545 248 L 520 265 Z" />
+
+      <!-- Pasto -->
+      <rect class="ground" x="0" y="420" width="1000" height="180" />
+
+      <!-- Camino -->
+      <path class="path" d="M 520 600 C 540 560, 570 520, 580 480 C 595 420, 560 410, 530 400" />
+
+      <!-- Árbol -->
+      <g class="tree">
+        <path class="trunk" d="M 180 430 C 175 500, 170 545, 165 600
+                               M 210 430 C 215 500, 220 545, 225 600" />
+        <path class="branch" d="M 195 460 C 160 440, 130 410, 115 380" />
+        <path class="branch" d="M 200 470 C 230 440, 255 415, 275 385" />
+
+        <circle class="leaf" cx="140" cy="360" r="45" />
+        <circle class="leaf" cx="200" cy="340" r="55" />
+        <circle class="leaf" cx="260" cy="360" r="45" />
+      </g>
+
+      <!-- Flores -->
+      <g class="flower">
+        <line class="stem" x1="720" y1="520" x2="720" y2="585"/>
+        <circle class="petal" cx="710" cy="520" r="10"/>
+        <circle class="petal" cx="730" cy="520" r="10"/>
+        <circle class="petal" cx="720" cy="510" r="10"/>
+        <circle class="center" cx="720" cy="520" r="7"/>
+      </g>
+
+      <g class="flower">
+        <line class="stem" x1="780" y1="535" x2="780" y2="595"/>
+        <circle class="petal" cx="770" cy="535" r="9"/>
+        <circle class="petal" cx="790" cy="535" r="9"/>
+        <circle class="petal" cx="780" cy="525" r="9"/>
+        <circle class="center" cx="780" cy="535" r="6"/>
+      </g>
+
+      <!-- Pasto detallito (rayitas) -->
+      <g class="blades">
+        <path class="blade" d="M 40 590 L 55 545" />
+        <path class="blade" d="M 70 590 L 85 550" />
+        <path class="blade" d="M 100 590 L 115 555" />
+        <path class="blade" d="M 900 590 L 915 545" />
+        <path class="blade" d="M 930 590 L 945 550" />
+        <path class="blade" d="M 960 590 L 975 555" />
+      </g>
+    </svg>
+  </main>
+</body>
+</html>
